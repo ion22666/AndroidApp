@@ -80,6 +80,25 @@ public class MainActivity extends Activity {
         applyFilters();
     }
 
+    @Override
+    public boolean onCreateOptionsMenu(android.view.Menu menu) {
+        menu.add(0, 1, 0, "Despre aplicație");
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(android.view.MenuItem item) {
+        if (item.getItemId() == 1) {
+            new android.app.AlertDialog.Builder(this)
+                    .setTitle("Împrumuturi Bancare")
+                    .setMessage("Aplicație pentru evidența împrumuturilor, realizată în Java și SQLite.")
+                    .setPositiveButton("Închide", null)
+                    .show();
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
+    }
+
     private void applyFilters() {
         if (adapter == null || searchInput == null || filterSpinner == null) return;
         String query = searchInput.getText().toString().trim().toLowerCase(Locale.ROOT);
