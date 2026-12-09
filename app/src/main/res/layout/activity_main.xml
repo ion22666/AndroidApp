@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Împrumuturi Bancare" android:textSize="24sp"
+        android:textStyle="bold" android:paddingBottom="12dp" />
+    <EditText android:id="@+id/searchInput" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="Caută după numele împrumutatului"
+        android:singleLine="true" />
+    <Spinner android:id="@+id/filterSpinner" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="8dp" />
+    <TextView android:id="@+id/totalText" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="8dp"
+        android:text="Împrumuturi: 0 | Total: 0 MDL" />
+    <Button android:id="@+id/addButton" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Adaugă împrumut" />
+    <ListView android:id="@+id/loanList" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:dividerHeight="1dp" />
+</LinearLayout>
